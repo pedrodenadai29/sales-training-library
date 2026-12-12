@@ -1,31 +1,27 @@
 # Guia Rápido de Treinamento Comercial
 
+**Classificação:** biblioteca interna de treinamento · **Branch principal:** `main`
+
+## Visão geral
+
 Biblioteca web local para consulta de treinamentos comerciais sobre peças e serviços, organizada por temas, subtemas e conteúdos em vídeo.
 
 ## Funcionalidades
 
-- Navegação por temas e subtemas.
-- Pesquisa de conteúdo.
+- Navegação por temas e subtemas e pesquisa de conteúdo.
 - Exibição de vídeos e materiais de apoio.
-- Interface responsiva para desktop e dispositivos móveis.
-- Preferência de tema claro/escuro.
-- Administração local do catálogo: criar, editar e excluir temas, subtemas e vídeos.
-- Seleção de pasta local para gravar a biblioteca e seus arquivos de vídeo.
+- Interface responsiva e tema claro/escuro.
+- Administração local para criar, editar e excluir temas, subtemas e vídeos.
+- Seleção de pasta local para gravar o catálogo e os arquivos de vídeo.
 - Sessão administrativa com expiração por inatividade e verificação de senha derivada por hash.
 
-## Conteúdo atual
+## Tecnologias e arquitetura
 
-A biblioteca recebida contém um tema, um subtema e um conteúdo de vídeo cadastrado: **Como aplicar descontos na ordem de vendas a nível de item e a nível de cabeçalho da ordem de venda**.
+Aplicação estática autocontida em HTML, CSS e JavaScript. Catálogo e lógica administrativa são incorporados em `treinamento.html`. A administração utiliza a File System Access API; preferências e estado de sessão ficam no navegador. Não foi identificado backend ou banco remoto nesta baseline.
 
-Os demais arquivos MP4 pequenos presentes na pasta de origem foram preservados no diretório `arquivos/videos/`, embora não estejam referenciados no catálogo atual.
+## Requisitos e execução
 
-## Executar
-
-1. Baixe ou extraia o repositório completo.
-2. Abra `treinamento.html` em um navegador moderno.
-3. Para utilizar a administração e selecionar a pasta da biblioteca, use Google Chrome ou Microsoft Edge no computador, em contexto seguro (`localhost` ou HTTPS).
-
-Para servir a pasta localmente:
+Abra `treinamento.html` em navegador moderno. Para administração e seleção de pasta, utilize Chrome ou Edge em contexto seguro (`localhost` ou HTTPS). Alternativamente:
 
 ```bash
 python -m http.server 8000
@@ -33,24 +29,20 @@ python -m http.server 8000
 
 Acesse `http://localhost:8000/treinamento.html`.
 
-## Estrutura
+## Conteúdo e assets
 
-- `treinamento.html`: aplicação, catálogo inicial, interface e lógica administrativa.
-- `arquivos/videos/`: vídeos associados ou preservados da pasta de origem.
-- `docs/ASSETS_EXTERNOS.md`: arquivo de vídeo maior que o limite de upload GitHub convencional.
+O catálogo inicial contém um tema, um subtema e um vídeo cadastrado. Outros vídeos preservados em `arquivos/videos/` podem não estar referenciados no catálogo. O arquivo `arquivos/videos/aplicacao-de-desconto.mp4` excede 100 MB e permanece no Google Drive, conforme `docs/ASSETS_EXTERNOS.md`; para versioná-lo no GitHub, é necessário Git LFS e envio por cliente Git compatível.
 
-## Arquitetura e limites
+## Dados, segurança e limitações
 
-- Aplicação estática, sem backend ou banco de dados remoto identificado.
-- Catálogo incorporado no HTML; alterações administrativas são gravadas na pasta local escolhida pelo usuário.
-- Preferências e estado da sessão usam armazenamento do navegador.
-- A permissão de acesso à pasta é concedida pelo navegador e não representa autorização corporativa multiusuário.
-- A senha administrativa é verificada no cliente; isso não equivale a autenticação server-side. Não utilize a biblioteca como sistema seguro de gestão de conteúdo compartilhado sem backend e controle de acesso no servidor.
+O repositório é privado por conter materiais internos. A permissão de pasta é concedida pelo navegador e não representa autorização corporativa multiusuário. A senha administrativa é verificada no cliente; não equivale a autenticação server-side. Não utilize como sistema compartilhado de gestão de conteúdo sem backend e controle de acesso no servidor.
 
-## Arquivo grande
+## Testes e documentação
 
-`arquivos/videos/aplicacao-de-desconto.mp4` possui aproximadamente 118 MB e excede o limite de 100 MB por arquivo do GitHub. O original permanece no Google Drive e está referenciado em `docs/ASSETS_EXTERNOS.md`. Para armazená-lo diretamente no GitHub, será necessário configurar Git LFS e enviar o objeto LFS por um cliente Git compatível.
+Consulte `PROJECT_CONTEXT.md`, `CHANGELOG.md` e `docs/ASSETS_EXTERNOS.md`. A publicação não representa homologação em todos os navegadores ou dispositivos.
 
-## Manutenção
+## Estrutura principal
 
-Ao alterar o catálogo, preserve `library_id`, `schema_version`, validações e a estrutura de conteúdo. Consulte `PROJECT_CONTEXT.md` e `CHANGELOG.md`.
+- `treinamento.html`: aplicação, catálogo e lógica administrativa.
+- `arquivos/videos/`: vídeos associados ou preservados da origem.
+- `docs/`: documentação de assets externos.
