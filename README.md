@@ -1,6 +1,6 @@
 # Guia Rápido de Treinamento Comercial
 
-**Classificação:** biblioteca interna de treinamento · **Visibilidade recomendada:** privada · **Branch principal:** `main`
+**Classificação:** biblioteca interna de treinamento · **Visibilidade:** pública · **Branch principal:** `main`
 
 ## Visão geral
 
@@ -35,7 +35,7 @@ O catálogo inicial contém um tema, um subtema e um vídeo cadastrado. Outros v
 
 ## Dados, segurança e limitações
 
-O repositório é privado por conter materiais internos. A permissão de pasta é concedida pelo navegador e não representa autorização corporativa multiusuário. A senha administrativa é verificada no cliente; não equivale a autenticação server-side. Não utilize como sistema compartilhado de gestão de conteúdo sem backend e controle de acesso no servidor.
+O repositório é público. Publique somente vídeos e materiais cuja divulgação externa tenha sido autorizada; conteúdos corporativos restritos devem permanecer fora do Git. A permissão de pasta é concedida pelo navegador e não representa autorização corporativa multiusuário. A senha administrativa é verificada no cliente; não equivale a autenticação server-side. Não utilize como sistema compartilhado de gestão de conteúdo sem backend e controle de acesso no servidor.
 
 ## Testes e documentação
 
