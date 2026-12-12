@@ -6,3 +6,9 @@ node_modules/
 dist/
 coverage/
 *.log
+
+# Conteúdo multimídia local, não publicar por padrão
+arquivos/videos/
+*.mp4
+*.mov
+*.webm
