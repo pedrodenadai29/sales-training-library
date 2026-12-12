@@ -1,6 +1,6 @@
 # Guia Rápido de Treinamento Comercial
 
-**Classificação:** biblioteca interna de treinamento · **Branch principal:** `main`
+**Classificação:** biblioteca interna de treinamento · **Visibilidade recomendada:** privada · **Branch principal:** `main`
 
 ## Visão geral
 
