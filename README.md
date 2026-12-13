@@ -1,51 +1,44 @@
-# Biblioteca de Treinamento Comercial — Demonstração
+# Sales Training Library
 
-**Demonstração:** Aplicação web local; catálogo inicial vazio para inclusão de materiais autorizados.
+[Português (Brasil)](README.pt-BR.md) · [Automated checks](https://github.com/pedrodenadai29/treinamento-comercial/actions) · [Visual portfolio](https://github.com/pedrodenadai29/pedrodenadai29/blob/main/docs/portfolio-previews.md)
 
-**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/treinamento-comercial/actions)
+## Overview
 
-## Visão geral
+Local web application for organizing training content by topic, subtopic and video. This public demonstration starts with an empty catalog and excludes internal commercial materials.
 
-Aplicação web local para organizar conteúdos de treinamento por temas, subtemas e vídeos. Esta versão pública demonstra a interface e os recursos administrativos sem distribuir procedimentos, vídeos ou materiais comerciais internos.
+## Features
 
-## Demonstração visual
+- Topic/subtopic navigation and search; playback of user-added content.
+- Responsive light/dark interface.
+- Local administration of topics, subtopics and videos; browser-selected storage folder.
+- Administrative session expiry and local hash verification.
 
-![Prévia real da aplicação](docs/demo-preview.jpg)
+## Visual demonstration
 
-Biblioteca demonstrativa em seu estado inicial vazio; materiais internos não fazem parte da publicação.
+![Sales training — empty demonstration library](docs/demo-preview.jpg)
 
-## Funcionalidades
+Reviewed local interface without internal training content.
 
-- Navegação por temas e subtemas e pesquisa de conteúdo.
-- Exibição de vídeos e materiais adicionados pelo próprio usuário.
-- Interface responsiva e tema claro/escuro.
-- Administração local para criar, editar e excluir temas, subtemas e vídeos.
-- Seleção de pasta local para gravar catálogo e arquivos.
-- Sessão administrativa com expiração por inatividade e verificação por hash.
+## Technology stack
 
-## Execução
+HTML, CSS, JavaScript and browser file-system/storage capabilities.
 
-Abra `treinamento.html` em navegador moderno. Para administração e seleção de pasta, utilize Chrome ou Edge em contexto seguro (`localhost` ou HTTPS). Alternativamente:
+## Installation and usage
+
+Open `treinamento.html` in a modern browser. For administration and folder access, use Chrome or Edge in a secure context (localhost or HTTPS). Alternatively, with Python 3 installed:
 
 ```bash
 python -m http.server 8000
 ```
 
-Acesse `http://localhost:8000/treinamento.html`.
+Open `http://localhost:8000/treinamento.html`. The public local demonstration account is documented in the Portuguese README; it must not be reused for operational systems.
 
-## Acesso de demonstração
+## Data, security and limitations
 
-- Usuário: `demo`
-- Senha: `demo`
+The catalog is empty; internal procedures, videos, presentations, pricing, customer and commercial records are not distributed. Include only content authorized for publication. Browser folder permissions and local authentication are not secure multi-user corporate access control.
 
-A credencial é exclusivamente local e serve apenas para demonstrar a interface. Não reutilize em sistemas corporativos.
+## Project documentation
 
-## Conteúdo e segurança
+[External assets policy](docs/ASSETS_EXTERNOS.md) · [Project context](PROJECT_CONTEXT.md) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
 
-O catálogo inicial está vazio. Vídeos, apresentações, scripts de vendas, preços, descontos, dados de clientes e materiais internos foram removidos da publicação. Adicione somente conteúdo que você tenha autorização para divulgar. A permissão de pasta é concedida pelo navegador e não representa autorização corporativa multiusuário.
-
-## Estrutura
-
-- `treinamento.html`: aplicação, catálogo inicial vazio e lógica administrativa.
-- `arquivos/videos/`: diretório local sugerido para vídeos adicionados pelo usuário.
-- `docs/ASSETS_EXTERNOS.md`: política de publicação de materiais.
+The original Portuguese documentation is preserved in [README.pt-BR.md](README.pt-BR.md), including additional configuration details and limitations.
