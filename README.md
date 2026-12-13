@@ -1,6 +1,8 @@
 # Biblioteca de Treinamento Comercial — Demonstração
 
-**Visibilidade:** pública · **Branch principal:** `main` · **Conteúdo:** catálogo vazio e sintético
+**Demonstração:** Aplicação web local; catálogo inicial vazio para inclusão de materiais autorizados.
+
+**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/treinamento-comercial/actions)
 
 ## Visão geral
 
