@@ -2,7 +2,7 @@
 
 **Demonstração:** Aplicação web local; catálogo inicial vazio para inclusão de materiais autorizados.
 
-**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/treinamento-comercial/actions)
+**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/sales-training-library/actions)
 
 ## Visão geral
 
