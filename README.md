@@ -8,6 +8,12 @@
 
 Aplicação web local para organizar conteúdos de treinamento por temas, subtemas e vídeos. Esta versão pública demonstra a interface e os recursos administrativos sem distribuir procedimentos, vídeos ou materiais comerciais internos.
 
+## Demonstração visual
+
+![Prévia real da aplicação](docs/demo-preview.jpg)
+
+Biblioteca demonstrativa em seu estado inicial vazio; materiais internos não fazem parte da publicação.
+
 ## Funcionalidades
 
 - Navegação por temas e subtemas e pesquisa de conteúdo.
