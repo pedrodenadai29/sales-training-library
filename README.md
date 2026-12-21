@@ -6,6 +6,14 @@
 
 Local web application for organizing training content by topic, subtopic and video. This public demonstration starts with an empty catalog and excludes internal commercial materials.
 
+## How do I build a quick reference library?
+
+1. In local administration, choose a storage folder. Create a topic such as **Orders** and a subtopic such as **Discounts**.
+2. Add an authorized clip covering one task. In the viewer, search by subject or browse from topic to subtopic to video.
+3. Test playback in the intended browser. The empty starter catalog depends on the content and permissions of the selected folder.
+
+**Explore the code** · [treinamento.html](treinamento.html)
+
 ## Features
 
 - Topic/subtopic navigation and search; playback of user-added content.
@@ -41,4 +49,4 @@ The catalog is empty; internal procedures, videos, presentations, pricing, custo
 
 [External assets policy](docs/ASSETS_EXTERNOS.md) · [Project context](PROJECT_CONTEXT.md) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
 
-The original Portuguese documentation is preserved in [README.pt-BR.md](README.pt-BR.md), including additional configuration details and limitations.
+For configuration details and limitations in Portuguese, see [README.pt-BR.md](README.pt-BR.md).
