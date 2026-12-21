@@ -8,6 +8,14 @@
 
 Aplicação web local para organizar conteúdos de treinamento por temas, subtemas e vídeos. Esta versão pública demonstra a interface e os recursos administrativos sem distribuir procedimentos, vídeos ou materiais comerciais internos.
 
+## Como montar uma trilha de consulta rápida?
+
+1. Na administração local, escolha a pasta de armazenamento. Crie um tema como **Pedidos** e um subtema como **Descontos**.
+2. Adicione um vídeo autorizado sobre uma tarefa específica. Na área de consulta, pesquise pelo assunto ou navegue pela sequência tema, subtema e vídeo.
+3. Teste a reprodução no navegador de destino. O catálogo começa vazio e depende do conteúdo e das permissões da pasta escolhida.
+
+**Para explorar o código** · [treinamento.html](treinamento.html)
+
 ## Demonstração visual
 
 ![Prévia real da aplicação](docs/demo-preview.jpg)
